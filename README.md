@@ -14,6 +14,8 @@
 
 ## Über das Projekt
 
+Die **Developer Akademie** stellt Fotogram als Lernprojekt zur Verfügung.
+
 Fotogram zeigt eine kuratierte Sammlung von zwölf Fotografien in einer übersichtlichen Galerie. Ein Klick auf ein Vorschaubild öffnet es in einer größeren Ansicht. Mit den Pfeilen kannst du durch die Bilder blättern; am Ende der Sammlung geht es wieder beim ersten Bild weiter.
 
 ## Funktionen
