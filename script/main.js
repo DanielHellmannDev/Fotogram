@@ -30,10 +30,14 @@ const title = [
 
 function render() {
   let contentRef = document.getElementById("content");
+  contentRef.innerHTML = "";
+
   for (let index = 0; index < pictures.length; index++) {
-    contentRef.innerHTML += `<img class="single_image"
-                              src="./assets/img/${pictures[index]}" 
-                              onclick="openDialog(${index})" alt="${pictures[index]}">`;
+    contentRef.innerHTML += `
+      <button class="thumbnail-btn" onclick="openDialog(${index})" aria-label="Bild öffnen: ${title[index]}">
+        <img class="single_image" src="./assets/img/${pictures[index]}" alt="${title[index]}">
+      </button>
+    `;
   }
 }
 
