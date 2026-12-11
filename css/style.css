@@ -1,0 +1,130 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: rgba(6, 23, 30, 1);
+}
+
+main {
+  flex: 1;
+  width: 100%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.main-content > h1 {
+  color: rgba(255, 255, 255, 1);
+  font-size: clamp(48px, calc(45.714px + 0.714vw), 56px);
+  text-align: center;
+  font-family: "Figtree";
+}
+
+.main-content {
+  width: 100%;
+  max-width: 1440px;
+  padding: clamp(40px, calc(5.714px + 10.714vw), 160px)
+    clamp(16px, calc(-18px + 10.625vw), 135px)
+    clamp(45px, calc(12.143px + 10.268vw), 160px);
+  display: flex;
+  flex-direction: column;
+  gap: clamp(56px, calc(49.143px + 2.143vw), 80px) 0;
+  justify-content: center;
+  align-items: center;
+}
+
+.header {
+  flex-shrink: 0;
+  width: 100%;
+  height: clamp(72px, calc(68.479px + 0.939vw), 82px);
+  background-color: rgba(9, 33, 42, 1);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 7px;
+  padding: 20px 0 20px clamp(103px, calc(89.972px + 3.474vw), 140px);
+}
+
+.header > p {
+  color: rgba(255, 255, 255, 1);
+  font-size: 30px;
+  font-family: "Fredoka";
+  font-weight: bold;
+}
+
+.header > img {
+  width: clamp(30px, calc(27.143px + 0.893vw), 40px);
+  height: clamp(30px, calc(27.143px + 0.893vw), 40px);
+}
+
+.single_image {
+  height: 150px;
+  width: 150px;
+  border-radius: 16px;
+  border: 2px solid rgba(18, 70, 88, 1);
+}
+
+#content {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 150px));
+  grid-gap: clamp(16px, calc(6.857px + 2.857vw), 48px) 16px;
+}
+
+footer {
+  flex-shrink: 0;
+  width: 100%;
+  height: clamp(103px, calc(94.197px + 2.347vw), 128px);
+  background-color: rgba(9, 33, 42, 1);
+
+  border-top-left-radius: 50% 20px;
+  border-top-right-radius: 50% 20px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+}
+
+.footer-da {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+.footer-da > p {
+  color: rgba(255, 255, 255, 1);
+  font-family: "Figtree";
+  font-size: 16px;
+}
+
+.footer-da > img {
+  width: 38px;
+}
+
+.footer-copyright {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+.footer-copyright > p {
+  color: rgba(153, 172, 179, 1);
+  font-family: "Figtree";
+  font-size: 16px;
+}
