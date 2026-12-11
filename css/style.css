@@ -47,21 +47,29 @@ main {
   width: 100%;
   height: clamp(72px, calc(68.479px + 0.939vw), 82px);
   background-color: rgba(9, 33, 42, 1);
+  gap: 7px;
+  padding: 20px 0 20px clamp(103px, calc(89.972px + 3.474vw), 140px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.header-content {
   display: flex;
   flex-direction: row;
   align-items: center;
-  gap: 7px;
-  padding: 20px 0 20px clamp(103px, calc(89.972px + 3.474vw), 140px);
+  max-width: 1440px;
+  width: 100%;
 }
 
-.header > p {
+.header-content > p {
   color: rgba(255, 255, 255, 1);
   font-size: 30px;
   font-family: "Fredoka";
   font-weight: bold;
 }
 
-.header > img {
+.header-content > img {
   width: clamp(30px, calc(27.143px + 0.893vw), 40px);
   height: clamp(30px, calc(27.143px + 0.893vw), 40px);
 }
@@ -71,9 +79,10 @@ main {
   width: 150px;
   border-radius: 16px;
   border: 2px solid rgba(18, 70, 88, 1);
+  object-fit: cover;
 }
 
-#content {
+.content {
   width: 100%;
   height: 100%;
   display: flex;
@@ -81,6 +90,10 @@ main {
   justify-content: center;
   grid-template-columns: repeat(auto-fill, minmax(150px, 150px));
   grid-gap: clamp(16px, calc(6.857px + 2.857vw), 48px) 16px;
+}
+
+.single_image:hover {
+  border: 2px solid rgba(107, 193, 225, 1);
 }
 
 footer {
@@ -127,4 +140,131 @@ footer {
   color: rgba(153, 172, 179, 1);
   font-family: "Figtree";
   font-size: 16px;
+}
+
+.overlay {
+  margin: auto;
+  width: 688px;
+  border-radius: 40px;
+  background-color: rgba(9, 33, 42, 1);
+}
+
+.overlay-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.overlay-header {
+  width: 100%;
+  padding: clamp(32px, calc(23.549px + 2.254vw), 56px)
+    clamp(31px, calc(19.38px + 3.099vw), 64px) 48px;
+  display: flex;
+  flex-direction: column-reverse;
+  position: relative;
+}
+
+.overlay-header > p {
+  font-size: 24px;
+  color: rgba(255, 255, 255, 1);
+  font-family: "Figtree";
+}
+
+.overlay-header > button {
+  align-self: flex-end;
+}
+
+.close-btn {
+  width: 32px;
+  height: 32px;
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.close-btn:hover {
+  background-color: rgba(18, 70, 88, 1);
+  border-radius: 50%;
+}
+
+.close-btn:active {
+  background-color: rgba(13, 50, 64, 1);
+}
+
+.overlay-main-content {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0px 64px 0px 64px;
+}
+
+.overlay_image {
+  width: clamp(300px, calc(208.451px + 24.413vw), 560px);
+  height: 375px;
+  object-fit: cover;
+}
+
+.overlay-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 48px clamp(41px, calc(-19.563px + 16.15vw), 213px)
+    clamp(32px, calc(23.549px + 2.254vw), 56px);
+}
+
+.previous-btn {
+  width: 60px;
+  height: 60px;
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(253, 91, 79, 0.1);
+  border-radius: 50%;
+}
+
+.previous-btn:hover {
+  background-color: rgba(253, 91, 79, 0.2);
+}
+
+.previous-btn > img {
+  transform: rotate(180deg);
+}
+
+.overlay-footer > p {
+  color: rgba(245, 245, 245, 1);
+  font-family: "Figtree";
+  font-weight: 500;
+}
+
+.next-btn {
+  width: 60px;
+  height: 60px;
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(253, 91, 79, 0.1);
+  border-radius: 50%;
+}
+
+.next-btn:hover {
+  background-color: rgba(253, 91, 79, 0.2);
+}
+
+@media screen and (min-width: 768px) {
+  .overlay-header {
+    flex-direction: row;
+    justify-content: space-between;
+  }
 }
