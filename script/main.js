@@ -20,7 +20,7 @@ const title = [
   "City by Night",
   "Clouds",
   "Duck",
-  "Humanby Night",
+  "Human by Night",
   "Icy Landscape",
   "Frozen Lake",
   "Frozen River",
@@ -33,7 +33,7 @@ function render() {
   for (let index = 0; index < pictures.length; index++) {
     contentRef.innerHTML += `<img class="single_image"
                               src="./assets/img/${pictures[index]}" 
-                              onclick="openDialog(${index})" alt="${pictures[index]}"></img>`;
+                              onclick="openDialog(${index})" alt="${pictures[index]}">`;
   }
 }
 
