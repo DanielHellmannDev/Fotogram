@@ -82,9 +82,11 @@ function renderDialog(index) {
 function nextImage(index) {
   let nextIndex = (index + 1) % pictures.length;
   renderDialog(nextIndex);
+  document.querySelector(".next-btn").focus();
 }
 
 function prevImage(index) {
   let prevIndex = (index - 1 + pictures.length) % pictures.length;
   renderDialog(prevIndex);
+  document.querySelector(".previous-btn").focus();
 }
